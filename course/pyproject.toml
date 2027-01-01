@@ -1,0 +1,24 @@
+[project]
+name = "course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Vaibhav-Kumar10", email = "vaibhav.23bce10972@vitbhopal.ac.in" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "gitsource>=0.0.5",
+]
+
+[project.scripts]
+course = "course:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+]
